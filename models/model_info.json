@@ -1,0 +1,25 @@
+{
+  "model": "TransformedTargetRegressor(log/exp) + Pipeline(RentCleaner -> RentFeatureGenerator(G) -> ColumnTransformer -> Ridge)",
+  "ridge_alpha": 0.1,
+  "random_state": 42,
+  "rent_anomaly_limit_excluded_from_training": 300000,
+  "trained_on_rows": 10169,
+  "validation_metrics_before_refit_normal": {
+    "R2": 0.8907,
+    "MAE": 3650.8703,
+    "RMSE": 5492.2447,
+    "MedAE": 2379.4253,
+    "MAPE_%": 13.5282
+  },
+  "validation_metrics_before_refit_all": {
+    "R2": 0.0055,
+    "MAE": 12942.1823,
+    "RMSE": 102085.8482,
+    "MedAE": 2421.4171,
+    "MAPE_%": 14.358
+  },
+  "python": "3.12.12",
+  "scikit-learn": "1.7.2",
+  "pandas": "2.3.3",
+  "numpy": "2.2.5"
+}
