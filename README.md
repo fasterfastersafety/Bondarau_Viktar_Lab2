@@ -95,7 +95,7 @@ python inference.py --test_path data/interim/test_raw.csv
 ## 5. Структура репозитория
 
 ```
-Surname_Name_Lab2/
+Bondarau_Viktar_Lab2/
 ├── README.md                    # Инструкция по развёртыванию и описание проекта
 ├── requirements.txt             # Список зависимостей с точными версиями
 ├── inference.py                 # CLI-скрипт инференса на сыром тесте
